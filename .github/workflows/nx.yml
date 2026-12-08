@@ -24,7 +24,7 @@ jobs:
       - name: Build nxcore.wasm
         run: |
           clang --version
-          ./nx/build.sh
+          sh nx/build.sh
           ls -la nx/nxcore.wasm
 
       - name: Shipped wasm matches a fresh build
