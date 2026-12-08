@@ -1,0 +1,66 @@
+name: NX core
+
+# Builds the FakeDevice NX WebAssembly core from source and runs the
+# repo's test suites. The core is freestanding C (-nostdlib, own tiny
+# runtime), so plain clang with the wasm32 target builds it — no
+# Emscripten/emscripten SDK is required. The full boot-equivalence check
+# (nx/tools/equiv.cjs) needs the iOS 14.8 kernelcache, which is Apple's
+# binary and is never committed; it runs locally, not here.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install wasm linker
+        run: sudo apt-get update && sudo apt-get install -y lld
+
+      - name: Build nxcore.wasm
+        run: |
+          clang --version
+          ./nx/build.sh
+          ls -la nx/nxcore.wasm
+
+      - name: Shipped wasm matches a fresh build
+        run: cmp nx/nxcore.wasm docs/nxcore.wasm
+
+      - name: Site core script parses
+        run: |
+          python3 - <<'PY'
+          h = open('docs/index.html').read()
+          i = h.index('<script>') + len('<script>')
+          j = h.index('</script>', i)
+          open('/tmp/nx_site_core.js', 'w').write(h[i:j])
+          assert 'createNxMachineFromModule' in h, 'NX bridge missing from site'
+          assert 'id="nxpill"' in h, 'NX marker missing from site'
+          PY
+          node --check /tmp/nx_site_core.js
+
+      - name: Repo JS test suites (unchanged JS core; they use ./-relative fixtures)
+        working-directory: build
+        run: |
+          node test_emu.mjs
+          node test_simd.mjs
+          node test_simdx.mjs
+          node test_mul.mjs
+
+      - name: NX bridge loads and instantiates
+        run: |
+          node -e "
+          const fs = require('fs');
+          const { createNxMachine } = require('./nx/js/nxemu.js');
+          (async () => {
+            const m = await createNxMachine(fs.readFileSync('nx/nxcore.wasm'), () => {}, () => {});
+            m.loadBytes(0x800000000n, new Uint8Array([0x00, 0x00, 0x80, 0x52, 0x00, 0x00, 0x40, 0xd4])); // mov w0,#0; hlt #0
+            m.pc = 0x800000000n;
+            const n = m.run(4);
+            if (m.icount !== 2) throw new Error('smoke run wrong icount ' + m.icount);
+            console.log('NX smoke OK, icount', m.icount);
+          })().catch(e => { console.error(e); process.exit(1); });
+          "
