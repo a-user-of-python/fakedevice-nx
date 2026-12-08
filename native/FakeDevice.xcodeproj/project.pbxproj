@@ -1,0 +1,304 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CC0000000000000000000001 /* FakeDeviceApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000001 /* FakeDeviceApp.swift */; };
+		CC0000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000002 /* ContentView.swift */; };
+		CC0000000000000000000003 /* MacRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000003 /* MacRootView.swift */; };
+		CC0000000000000000000004 /* iPadRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000004 /* iPadRootView.swift */; };
+		CC0000000000000000000005 /* EmulatorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000005 /* EmulatorViewModel.swift */; };
+		CC0000000000000000000007 /* GlassCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000007 /* GlassCard.swift */; };
+		CC0000000000000000000010 /* FirstRunFetcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000010 /* FirstRunFetcher.swift */; };
+		CC0000000000000000000008 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000008 /* Assets.xcassets */; };
+		EE0000000000000000000001 /* EmulatorCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD0000000000000000000001 /* EmulatorCore.swift */; };
+		EE0000000000000000000002 /* Machine.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD0000000000000000000002 /* Machine.swift */; };
+		EE0000000000000000000003 /* CPU.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD0000000000000000000003 /* CPU.swift */; };
+		EE0000000000000000000004 /* SIMD.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD0000000000000000000004 /* SIMD.swift */; };
+		EE0000000000000000000005 /* Boot.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD0000000000000000000005 /* Boot.swift */; };
+		EE0000000000000000000006 /* Backdoor.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD0000000000000000000006 /* Backdoor.swift */; };
+		EE0000000000000000000007 /* FakeDeviceCoreMachine.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD0000000000000000000007 /* FakeDeviceCoreMachine.swift */; };
+		EE0000000000000000000008 /* SelfTestProgram.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD0000000000000000000008 /* SelfTestProgram.swift */; };
+		EE0000000000000000000009 /* TranslatorPack.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD0000000000000000000009 /* TranslatorPack.swift */; };
+		EE0000000000000000000010 /* Inflate.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD0000000000000000000010 /* Inflate.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		BB0000000000000000000001 /* FakeDeviceApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FakeDeviceApp.swift; sourceTree = "<group>"; };
+		BB0000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BB0000000000000000000003 /* MacRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacRootView.swift; sourceTree = "<group>"; };
+		BB0000000000000000000004 /* iPadRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iPadRootView.swift; sourceTree = "<group>"; };
+		BB0000000000000000000005 /* EmulatorViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmulatorViewModel.swift; sourceTree = "<group>"; };
+		BB0000000000000000000007 /* GlassCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassCard.swift; sourceTree = "<group>"; };
+		BB0000000000000000000008 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BB0000000000000000000009 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BB0000000000000000000010 /* FirstRunFetcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirstRunFetcher.swift; sourceTree = "<group>"; };
+		AA0000000000000000000009 /* FakeDevice.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FakeDevice.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DD0000000000000000000001 /* EmulatorCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmulatorCore.swift; sourceTree = "<group>"; };
+		DD0000000000000000000002 /* Machine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Machine.swift; sourceTree = "<group>"; };
+		DD0000000000000000000003 /* CPU.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CPU.swift; sourceTree = "<group>"; };
+		DD0000000000000000000004 /* SIMD.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SIMD.swift; sourceTree = "<group>"; };
+		DD0000000000000000000005 /* Boot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Boot.swift; sourceTree = "<group>"; };
+		DD0000000000000000000006 /* Backdoor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Backdoor.swift; sourceTree = "<group>"; };
+		DD0000000000000000000007 /* FakeDeviceCoreMachine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FakeDeviceCoreMachine.swift; sourceTree = "<group>"; };
+		DD0000000000000000000008 /* SelfTestProgram.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelfTestProgram.swift; sourceTree = "<group>"; };
+		DD0000000000000000000009 /* TranslatorPack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslatorPack.swift; sourceTree = "<group>"; };
+		DD0000000000000000000010 /* Inflate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Inflate.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA0000000000000000000007 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA0000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000003 /* FakeDevice */,
+				AA0000000000000000000010 /* FakeDeviceCore */,
+				AA0000000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000003 /* FakeDevice */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000000000000000000001 /* FakeDeviceApp.swift */,
+				BB0000000000000000000002 /* ContentView.swift */,
+				BB0000000000000000000003 /* MacRootView.swift */,
+				BB0000000000000000000004 /* iPadRootView.swift */,
+				BB0000000000000000000005 /* EmulatorViewModel.swift */,
+				BB0000000000000000000007 /* GlassCard.swift */,
+				BB0000000000000000000008 /* Assets.xcassets */,
+				BB0000000000000000000009 /* Info.plist */,
+				BB0000000000000000000010 /* FirstRunFetcher.swift */,
+			);
+			path = FakeDevice;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000009 /* FakeDevice.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000010 /* FakeDeviceCore */ = {
+			isa = PBXGroup;
+			children = (
+				DD0000000000000000000001 /* EmulatorCore.swift */,
+				DD0000000000000000000002 /* Machine.swift */,
+				DD0000000000000000000003 /* CPU.swift */,
+				DD0000000000000000000004 /* SIMD.swift */,
+				DD0000000000000000000005 /* Boot.swift */,
+				DD0000000000000000000006 /* Backdoor.swift */,
+				DD0000000000000000000007 /* FakeDeviceCoreMachine.swift */,
+				DD0000000000000000000008 /* SelfTestProgram.swift */,
+				DD0000000000000000000009 /* TranslatorPack.swift */,
+				DD0000000000000000000010 /* Inflate.swift */,
+			);
+			path = FakeDeviceCore/Sources/FakeDeviceCore;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA0000000000000000000005 /* FakeDevice */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA000000000000000000000B /* Build configuration list for PBXNativeTarget "FakeDevice" */;
+			buildPhases = (
+				AA0000000000000000000006 /* Sources */,
+				AA0000000000000000000007 /* Frameworks */,
+				AA0000000000000000000008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FakeDevice;
+			productName = FakeDevice;
+			productReference = AA0000000000000000000009 /* FakeDevice.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					AA0000000000000000000005 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = AA000000000000000000000A /* Build configuration list for PBXProject "FakeDevice" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA0000000000000000000002;
+			productRefGroup = AA0000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA0000000000000000000005 /* FakeDevice */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA0000000000000000000008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC0000000000000000000008 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA0000000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC0000000000000000000001 /* FakeDeviceApp.swift in Sources */,
+				CC0000000000000000000002 /* ContentView.swift in Sources */,
+				CC0000000000000000000003 /* MacRootView.swift in Sources */,
+				CC0000000000000000000004 /* iPadRootView.swift in Sources */,
+				CC0000000000000000000005 /* EmulatorViewModel.swift in Sources */,
+				CC0000000000000000000010 /* FirstRunFetcher.swift in Sources */,
+				CC0000000000000000000007 /* GlassCard.swift in Sources */,
+				EE0000000000000000000001 /* EmulatorCore.swift in Sources */,
+				EE0000000000000000000002 /* Machine.swift in Sources */,
+				EE0000000000000000000003 /* CPU.swift in Sources */,
+				EE0000000000000000000004 /* SIMD.swift in Sources */,
+				EE0000000000000000000005 /* Boot.swift in Sources */,
+				EE0000000000000000000006 /* Backdoor.swift in Sources */,
+				EE0000000000000000000007 /* FakeDeviceCoreMachine.swift in Sources */,
+				EE0000000000000000000008 /* SelfTestProgram.swift in Sources */,
+				EE0000000000000000000009 /* TranslatorPack.swift in Sources */,
+				EE0000000000000000000010 /* Inflate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA000000000000000000000C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AA000000000000000000000D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		AA000000000000000000000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FakeDevice/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.user.fakedevice;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA000000000000000000000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FakeDevice/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.user.fakedevice;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA000000000000000000000A /* Build configuration list for PBXProject "FakeDevice" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000000000000000000000C /* Debug */,
+				AA000000000000000000000D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA000000000000000000000B /* Build configuration list for PBXNativeTarget "FakeDevice" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000000000000000000000E /* Debug */,
+				AA000000000000000000000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA0000000000000000000001 /* Project object */;
+}

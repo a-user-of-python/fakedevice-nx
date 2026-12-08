@@ -1,0 +1,18 @@
+# The kernel binary is Apple's and is never committed (see kernelcache/PROVENANCE.md)
+kernelcache/*.raw
+kernelcache/*.im4p
+*.ipsw
+
+# JavaScript / tooling
+node_modules/
+
+# Xcode
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Apple device tree extracted from the IPSW (Apple binary, never committed)
+build/devicetree-*.bin
+rootfs/
+runs/
+__pycache__/
